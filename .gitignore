@@ -1,0 +1,16 @@
+# Unity Generated Files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Assets/AssetStoreTools/
+/Assets/StreamingAssets/
+
+# Visual Studio / IDE Generated Files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
